@@ -21,7 +21,7 @@ One complete classic banana cake recipe built on one pound each of flour, butter
 
 Entry for the make.fun bounty [One Pound, One Perfect Banana Cake](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5).
 
-`main.ts` (Node standard library only) writes the recipe above to `output/entry.txt`. Run it from anywhere:
+`main.ts` (Node standard library only) writes the recipe above to `output/entry.txt`. Before writing, it validates the recipe against the bounty brief: all five one-pound ingredients in pounds and grams, oven temperature and pan, the method steps in order with doneness signs, two genuinely different variations, three fail-proof tips (moist crumb, even rise, banana flavour), the sensory description, and the 1–1000 character gate. It writes to `$MAKEFUN_OUTPUT_DIR` when set, so it works with the grader's read-only repository mount. Run it from anywhere:
 
 ```sh
 node main.ts
